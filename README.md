@@ -57,8 +57,5 @@ Enhanced AI Models for better accuracy in complex environments.
 This repository provides a valuable resource for developers and researchers working on smart parking solutions. With further refinements, it could become a benchmark for parking slot detection systems.
 
 ⭐ Star the repo if you find it useful!
-🔗 GitHub Link: https://github.com/RaviNarada/Parking_Slot_Detection.git
+🔗 GitHub Link: https://github.com/satishganta10/Parking-Slot-Detection.git
 
-## data
-
-You can download the data and model I used in this tutorial [here](https://drive.google.com/drive/folders/1CjEFWihRqTLNUnYRwHXxGAVwSXF2k8QC?usp=sharing).
